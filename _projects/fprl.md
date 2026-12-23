@@ -8,7 +8,7 @@ period: Aug 2025 &ndash; Jun 2026
 related_publications: false
 ---
 
-This page covers two separate pieces of work: a [published paper](#paper) and a [browser demo](#demo) inspired by its idea.
+A [published paper](#paper), and a [small browser demo](#demo) that applies its idea.
 
 ---
 
@@ -43,18 +43,11 @@ I tested the design with module ablations, alternative ways of modeling motion, 
 
 *Personal project. Dec 2026.*
 
-A web app that reads expressions from a camera in real time. It takes up the paper's idea of reading local facial movement over time, but it is a new, much smaller model and **does not use the FPRL method**. The results above do not apply to it.
+A small application of the paper's idea: it follows local facial movements over time to read expressions from a camera, in real time and entirely in the browser. It combines 52 facial movement scores from MediaPipe with features from a pretrained CNN. A small temporal model that I trained on CREMA-D then estimates how a group of people would divide between six expression labels.
 
 [Open the demo](https://tomzongyiyang.github.io/facial-expression-reader/) or [view the code and evaluation on GitHub](https://github.com/TomZongyiYang/facial-expression-reader)
 
 {% include figure.liquid loading="lazy" path="assets/img/expression-demo.webp" class="img-fluid rounded z-depth-1" alt="The demo reading a video clip, with the share of people who would pick each expression label" zoomable=true %}
-
-|                 | Paper (FPRL)                                       | Demo                                                 |
-| :-------------- | :------------------------------------------------- | :--------------------------------------------------- |
-| **Goal**        | Higher accuracy on real-world video                | Real-time use in a browser                           |
-| **Local cues**  | Six regions segmented by Grounded SAM 2            | 52 facial movement scores from MediaPipe             |
-| **Output**      | One expression label per clip                      | How a group of people would divide between six labels |
-| **Data**        | MAFW and DFEW                                      | CREMA-D                                              |
 
 #### Features
 
