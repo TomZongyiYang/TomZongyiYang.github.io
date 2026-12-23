@@ -30,15 +30,15 @@ The questions I care about most are:
 
 <h2>education</h2>
 
-<div class="d-sm-flex justify-content-between mb-2">
-  <div class="mr-3"><strong>University of California, San Diego</strong><br>MS in Computer Science and Engineering</div>
+<div class="d-flex flex-wrap justify-content-between mb-2">
+  <div style="flex: 1 1 20rem"><strong>University of California, San Diego</strong><br>MS in Computer Science and Engineering</div>
   <div>Sep 2026 &ndash; Mar 2028</div>
 </div>
-<div class="d-sm-flex justify-content-between mb-2">
-  <div class="mr-3"><strong>Shandong University</strong><br>BEng in Software Engineering (AI Honors Program)</div>
+<div class="d-flex flex-wrap justify-content-between mb-2">
+  <div style="flex: 1 1 20rem"><strong>Shandong University</strong><br>BEng in Software Engineering (AI Honors Program)</div>
   <div>Sep 2022 &ndash; Jun 2026</div>
 </div>
-<div class="d-sm-flex justify-content-between mb-4">
-  <div class="mr-3"><strong>City University of Hong Kong</strong><br>Exchange program</div>
+<div class="d-flex flex-wrap justify-content-between mb-4">
+  <div style="flex: 1 1 20rem"><strong>City University of Hong Kong</strong><br>Exchange program</div>
   <div>Jan 2025 &ndash; May 2025</div>
 </div>
