@@ -8,7 +8,13 @@ period: Aug 2025 &ndash; Jun 2026
 related_publications: false
 ---
 
-Shandong University, advised by Prof. Lei Meng. Aug 2025 – Jun 2026.
+This page covers two separate pieces of work: a [published paper](#paper) and a [browser demo](#demo) inspired by its idea.
+
+---
+
+### 1. Paper: Facial Primitive-guided Representation Learning (FPRL) {#paper}
+
+*Shandong University, advised by Prof. Lei Meng. Aug 2025 – Jun 2026. Published at ACM MMAsia 2026.*
 
 Video models that look at the whole frame pick up background, lighting and head pose along with the expression. I led the development of Facial Primitive-guided Representation Learning (FPRL), which points the model at the parts of the face that carry emotion. My work covered model design, training, benchmarking, ablation studies and visualization.
 
@@ -31,14 +37,39 @@ I tested the design with module ablations, alternative ways of modeling motion, 
 
 [Read the paper](https://doi.org/10.1145/3862739.3863276)
 
-#### Live demo
+---
 
-After the paper I built a small expression reader that runs in the browser. It is a separate and much lighter model, not FPRL itself, because FPRL relies on Grounded SAM 2 masks and does not run in real time.
+### 2. Demo: Facial expression reader {#demo}
+
+*Personal project. Dec 2026.*
+
+A web app that reads expressions from a camera in real time. It takes up the paper's idea of reading local facial movement over time, but it is a new, much smaller model and **does not use the FPRL method**. The results above do not apply to it.
+
+[Open the demo](https://tomzongyiyang.github.io/facial-expression-reader/) or [view the code and evaluation on GitHub](https://github.com/TomZongyiYang/facial-expression-reader)
 
 {% include figure.liquid loading="lazy" path="assets/img/expression-demo.webp" class="img-fluid rounded z-depth-1" alt="The demo reading a video clip, with the share of people who would pick each expression label" zoomable=true %}
 
-- **Runs on the visitor's device.** About 15 readings a second on a laptop GPU, and no video is uploaded.
-- **Predicts how people would disagree.** It is trained on the votes of about 10 raters per clip instead of a single label.
-- **Adapts to a new face.** On 91 actors from CREMA-D, each scored by a model that had not seen them, a short neutral clip of the person raised accuracy from 58.5% to 63.3%. A single human rater, who did not see that clip, reached 56.6%.
+|                 | Paper (FPRL)                                       | Demo                                                 |
+| :-------------- | :------------------------------------------------- | :--------------------------------------------------- |
+| **Goal**        | Higher accuracy on real-world video                | Real-time use in a browser                           |
+| **Local cues**  | Six regions segmented by Grounded SAM 2            | 52 facial movement scores from MediaPipe             |
+| **Output**      | One expression label per clip                      | How a group of people would divide between six labels |
+| **Data**        | MAFW and DFEW                                      | CREMA-D                                              |
 
-[Open the demo](https://tomzongyiyang.github.io/facial-expression-reader/) or [view the code on GitHub](https://github.com/TomZongyiYang/facial-expression-reader)
+#### Features
+
+- **Private.** Video is processed on the visitor's device and never uploaded.
+- **Real time.** It gives about 15 readings a second on a laptop GPU.
+- **Adapts to the user.** A short calibration on a neutral face makes readings more accurate.
+
+#### Results
+
+Accuracy on 91 CREMA-D actors, each scored by a model that had not seen them:
+
+| Method                | Accuracy |
+| :-------------------- | -------: |
+| Demo, calibrated      |    63.3% |
+| Demo, not calibrated  |    58.5% |
+| One human rater       |    56.6% |
+
+The human raters did not see a neutral reference, so the uncalibrated result is the fair comparison.
