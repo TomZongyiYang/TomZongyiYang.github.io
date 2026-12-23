@@ -3,6 +3,8 @@ layout: page
 title: Product retrieval for live-stream video
 description: Matching products to live-stream video by combining image and text features.
 importance: 4
+organization: Shandong University
+period: Sep 2024 &ndash; Feb 2025
 ---
 
 Shandong University, supervised by Prof. Lei Meng. Sep 2024 – Feb 2025.

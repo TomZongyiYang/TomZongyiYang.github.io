@@ -3,6 +3,8 @@ layout: page
 title: Hierarchical classification of places
 description: Predicting missing place categories from only a name and a location.
 importance: 6
+organization: Shandong University
+period: Sep 2023 &ndash; Jun 2024
 ---
 
 Course project with one teammate, supervised by Prof. Meng Chen, Shandong University. Sep 2023 – Jun 2024.

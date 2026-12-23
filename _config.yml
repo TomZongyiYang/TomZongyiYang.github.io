@@ -9,7 +9,7 @@ last_name: Yang
 contact_note: >
   The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Tom Zongyi Yang is a master's student in Computer Science and Engineering at UC San Diego, interested in computer vision and human-centered AI.
+  Tom Zongyi Yang is a master's student in Computer Science and Engineering at UC San Diego, interested in how AI can better understand people and meet human needs.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.

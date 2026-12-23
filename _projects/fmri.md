@@ -3,6 +3,8 @@ layout: page
 title: Reconstructing images from brain activity
 description: Benchmarking fMRI-to-image models and fine-tuning Stable Diffusion with ControlNet.
 importance: 2
+organization: Hong Kong University of Science and Technology
+period: Apr 2025 &ndash; Sep 2025
 ---
 
 Hong Kong University of Science and Technology, advised by Prof. Xiaomeng Li. Apr 2025 – Sep 2025.

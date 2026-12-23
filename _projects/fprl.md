@@ -3,6 +3,8 @@ layout: page
 title: Facial expression recognition in real-world video
 description: A video model guided by six facial regions. Published at ACM MMAsia 2026.
 importance: 1
+organization: Shandong University
+period: Aug 2025 &ndash; Jun 2026
 related_publications: false
 ---
 

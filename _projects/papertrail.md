@@ -3,6 +3,8 @@ layout: page
 title: PaperTrail
 description: A decentralized web app for discovering and sharing research papers.
 importance: 3
+organization: UC San Diego
+period: Oct 2026 &ndash; Dec 2026
 ---
 
 Team project for CSE 210: Principles of Software Engineering, UC San Diego. Oct 2026 – Dec 2026.

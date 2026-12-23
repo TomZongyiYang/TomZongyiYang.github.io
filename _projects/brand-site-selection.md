@@ -3,6 +3,8 @@ layout: page
 title: Choosing sites for new retail stores
 description: Learning brand representations from where chains already have stores.
 importance: 5
+organization: Shandong University
+period: Sep 2024 &ndash; Mar 2025
 ---
 
 Shandong University, advised by Prof. Meng Chen. Sep 2024 – Mar 2025.
