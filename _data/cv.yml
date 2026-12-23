@@ -17,6 +17,8 @@ cv:
         studyType: Master of Science
         start_date: Sep 2026
         end_date: Mar 2028
+        highlights:
+          - "GPA: 4.0/4.0"
 
       - institution: Shandong University
         location: Jinan, China
@@ -34,7 +36,7 @@ cv:
         start_date: Jan 2025
         end_date: May 2025
         highlights:
-          - "GPA: 4.03/4.3"
+          - "GPA: 4.04/4.3"
 
     Experience:
       - company: Shandong University
