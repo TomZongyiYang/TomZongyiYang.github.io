@@ -18,9 +18,7 @@ latest_posts:
   enabled: false
 ---
 
-I am a master's student at UC San Diego. My research interests are **computer vision**, **deep learning**, **human-computer interaction (HCI)**, and the intersection of **AI and cognitive science**.
-
-Broadly, I want to understand how people perceive, think and feel, and use that understanding to build AI that works more naturally with them.
+I am a master's student at UC San Diego. My research interests lie at the intersection of **computer vision** and **human-centered AI**. I work on models that understand people through images and video, and I am drawn to human-computer interaction and cognitive science: how people perceive, think and feel, and how that can shape AI that works more naturally with them.
 
 **I am looking for a Summer 2027 internship** in machine learning, computer vision or software engineering. My [resume](/assets/pdf/Tom_Yang_Resume.pdf) has the details.
 
