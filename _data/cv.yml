@@ -1,0 +1,98 @@
+cv:
+  name: Tom Zongyi Yang
+  email: zongyiyang03@gmail.com
+  location: San Diego, CA
+
+  social_networks:
+    - network: GitHub
+      username: TomZongyiYang
+    - network: LinkedIn
+      username: tomyang03
+
+  sections:
+    Education:
+      - institution: University of California, San Diego
+        location: San Diego, CA
+        area: Computer Science and Engineering
+        studyType: Master of Science
+        start_date: Sep 2026
+        end_date: Mar 2028
+
+      - institution: Shandong University
+        location: Jinan, China
+        area: Software Engineering (AI Honors Program)
+        studyType: Bachelor of Engineering
+        start_date: Sep 2022
+        end_date: Jun 2026
+        highlights:
+          - "GPA: 3.96/4.0 (93.04/100)"
+          - "Rank: 4/337 (top 1.2%)"
+
+      - institution: City University of Hong Kong
+        location: Hong Kong
+        studyType: Exchange Program
+        start_date: Jan 2025
+        end_date: May 2025
+        highlights:
+          - "GPA: 4.03/4.3"
+
+    Experience:
+      - company: Shandong University
+        position: Undergraduate Researcher, advised by Prof. Lei Meng
+        location: Jinan, China
+        start_date: Aug 2025
+        end_date: Jun 2026
+        summary: Dynamic facial expression recognition in unconstrained environments
+        highlights:
+          - Led end-to-end development of a dynamic facial expression recognition pipeline on MAFW and DFEW, including model design, training, benchmarking, ablation studies and visualization.
+          - Proposed Facial Primitive-guided Representation Learning (FPRL), extracting six facial primitives with Grounded SAM 2 and fusing their local facial dynamics into global video representations.
+          - Improved UAR/WAR over the video-only S4D baseline by 1.51/1.06 percentage points on MAFW and 0.15/0.34 on DFEW.
+
+      - company: Hong Kong University of Science and Technology
+        position: Research Assistant, advised by Prof. Xiaomeng Li
+        location: Hong Kong
+        start_date: Apr 2025
+        end_date: Sep 2025
+        summary: fMRI decoding and reconstruction
+        highlights:
+          - Reproduced and benchmarked NeuroPictor, MindEye and MindEye2 for fMRI-to-image reconstruction on the Natural Scenes Dataset (NSD).
+          - Fine-tuned Stable Diffusion with ControlNet for conditional image synthesis.
+
+    Projects:
+      - name: PaperTrail, a decentralized research paper discovery platform
+        summary: "CSE 210: Principles of Software Engineering, UC San Diego"
+        date: Fall 2026
+        highlights:
+          - Co-developed a research paper discovery platform using React, TypeScript and the OpenAlex API, with iterative sprints, peer code reviews and CI/CD workflows.
+          - Built a community paper browser using the AT Protocol for cross-user discovery and OAuth-based paper sharing on Bluesky.
+
+      - name: Multimodal product retrieval for live-stream video
+        summary: Supervised by Prof. Lei Meng, Shandong University
+        start_date: 2024
+        end_date: 2025
+        highlights:
+          - Developed a multimodal product retrieval system in PyTorch on 50K livestream video-product pairs, integrating Faster R-CNN, GRU and BPR-MF.
+          - Benchmarked attention-based fusion (0.893 AUC) against feature concatenation (0.871 AUC) on 15K test queries.
+
+    Awards:
+      - title: Outstanding Graduate, Class of 2026
+        date: Jan 2026
+        awarder: Shandong University
+
+      - title: National Scholarship for Undergraduate Students, 2023–2024
+        date: Dec 2024
+        awarder: Ministry of Education, China
+
+      - title: Meritorious Winner, Interdisciplinary Contest in Modeling
+        date: May 2024
+
+    Skills:
+      - name: Programming languages
+        icon: fa-solid fa-code
+        keywords: Python, C++, Java, SQL, Shell
+      - name: ML and tools
+        icon: fa-solid fa-toolbox
+        keywords: PyTorch, NumPy, OpenCV, scikit-learn, Stable Diffusion, Git, Linux, LaTeX
+      - name: Areas
+        icon: fa-solid fa-eye
+        keywords: Computer Vision, Multimodal Learning, Video Understanding, Diffusion Models, Representation Learning

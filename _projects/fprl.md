@@ -1,0 +1,30 @@
+---
+layout: page
+title: Facial expression recognition in real-world video
+description: A video model guided by six facial regions. Published at ACM MMAsia 2026.
+importance: 1
+related_publications: false
+---
+
+Shandong University, advised by Prof. Lei Meng. Aug 2025 – Jun 2026.
+
+Video models that look at the whole frame pick up background, lighting and head pose along with the expression. I led the development of Facial Primitive-guided Representation Learning (FPRL), which points the model at the parts of the face that carry emotion. My work covered model design, training, benchmarking, ablation studies and visualization.
+
+#### How it works
+
+1. **Encode.** Grounded SAM 2 segments six facial regions (two eyes, two cheeks, nose and mouth), and each region becomes its own token.
+2. **Model motion.** Frame-to-frame changes in those tokens capture how each region moves.
+3. **Inject.** The region tokens are fused back into the global video representation before classification.
+
+#### Results
+
+Improvement over the video-only S4D baseline, in percentage points:
+
+| Dataset | Unweighted average recall | Weighted average recall |
+| :------ | ------------------------: | ----------------------: |
+| MAFW    |                     +1.51 |                   +1.06 |
+| DFEW    |                     +0.15 |                   +0.34 |
+
+Ablation studies and Grad-CAM visualizations support the contribution of each module.
+
+[Read the paper](https://doi.org/10.1145/3862739.3863276)
