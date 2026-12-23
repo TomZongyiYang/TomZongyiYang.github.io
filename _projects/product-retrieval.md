@@ -7,7 +7,10 @@ importance: 4
 
 Shandong University, supervised by Prof. Lei Meng. Sep 2024 – Feb 2025.
 
-A multimodal retrieval system that matches products to live-stream video, built in PyTorch on 50K video-product pairs. It combines Faster R-CNN for visual features, a GRU for temporal text modeling and BPR-MF for product ranking.
+A multimodal retrieval system that finds the product a live-stream host is talking about, built in PyTorch on 50K video-product pairs. It combines Faster R-CNN for visual features, a GRU for temporal text modeling and BPR-MF for product ranking.
+
+- Precomputing features offline made training 100 times faster per sample.
+- Refined negative sampling to handle class imbalance across 23 product categories.
 
 Results on 15K test queries:
 

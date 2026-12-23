@@ -25,6 +25,6 @@ Improvement over the video-only S4D baseline, in percentage points:
 | MAFW    |                     +1.51 |                   +1.06 |
 | DFEW    |                     +0.15 |                   +0.34 |
 
-Ablation studies and Grad-CAM visualizations support the contribution of each module.
+I tested the design with module ablations, alternative ways of modeling motion, different injection depths and Grad-CAM visualizations. They support the contribution of each module.
 
 [Read the paper](https://doi.org/10.1145/3862739.3863276)

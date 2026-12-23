@@ -9,5 +9,7 @@ Hong Kong University of Science and Technology, advised by Prof. Xiaomeng Li. Ap
 
 This project looked at how well an image a person is viewing can be reconstructed from their fMRI signals.
 
+- Reviewed 12 recent papers on fMRI-based image reconstruction.
 - Reproduced and benchmarked NeuroPictor, MindEye and MindEye2 on the Natural Scenes Dataset (NSD).
 - Fine-tuned Stable Diffusion with ControlNet for conditional image synthesis.
+- Replaced a decoder based on a masked autoencoder (MAE) with ridge regression, which made decoding more stable and improved semantic accuracy.

@@ -13,12 +13,14 @@ PaperTrail is a web app for discovering, saving and discussing research papers. 
 
 My main contributions were:
 
-- A community browser that finds papers published by other users across their personal data servers
-- Sharing papers to Bluesky through OAuth
-- Filtering papers by research area
+- **Foundation.** Set up the frontend routes and shared TypeScript interfaces that let the team build features in parallel.
+- **Community browser.** Finds and validates papers published by other users across their personal data servers, removes duplicates and recovers when some servers fail.
+- **Bluesky sharing.** Posts papers through OAuth authorization and prevents duplicate posts.
+- **Research area filter.** Covers 26 academic fields through the OpenAlex API.
+- **Tests.** Service, component and end-to-end tests with Vitest and Playwright.
 
 We worked in Agile sprints with peer code review and automated checks in GitHub Actions.
 
-**Built with** React, TypeScript, OpenAlex API and AT Protocol.
+**Built with** React, TypeScript, OpenAlex API, AT Protocol, Vitest and Playwright.
 
 [View the code on GitHub](https://github.com/Caffeinated-Coders-CSE-210/PaperTrail)
