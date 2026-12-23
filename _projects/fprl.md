@@ -30,3 +30,15 @@ Improvement over the video-only S4D baseline, in percentage points:
 I tested the design with module ablations, alternative ways of modeling motion, different injection depths and Grad-CAM visualizations. They support the contribution of each module.
 
 [Read the paper](https://doi.org/10.1145/3862739.3863276)
+
+#### Live demo
+
+After the paper I built a small expression reader that runs in the browser. It is a separate and much lighter model, not FPRL itself, because FPRL relies on Grounded SAM 2 masks and does not run in real time.
+
+{% include figure.liquid loading="lazy" path="assets/img/expression-demo.webp" class="img-fluid rounded z-depth-1" alt="The demo reading a sample clip, with the share of people who would pick each expression label" zoomable=true %}
+
+- **Runs on the visitor's device.** About 15 readings a second on a laptop GPU, and no video is uploaded.
+- **Predicts how people would disagree.** It is trained on the votes of about 10 raters per clip instead of a single label.
+- **Adapts to a new face.** On 91 actors from CREMA-D, each scored by a model that had not seen them, a short neutral clip of the person raised accuracy from 58.5% to 63.3%. A single human rater, who did not see that clip, reached 56.6%.
+
+[Open the demo](https://tomzongyiyang.github.io/facial-expression-reader/) or [view the code on GitHub](https://github.com/TomZongyiYang/facial-expression-reader)
