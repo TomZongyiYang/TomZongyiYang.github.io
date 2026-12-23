@@ -9,11 +9,11 @@ last_name: Yang
 contact_note: >
   The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Tom Zongyi Yang is a master's student in Computer Science and Engineering at UC San Diego, working on computer vision and multimodal learning.
+  Tom Zongyi Yang is a master's student in Computer Science and Engineering at UC San Diego, interested in computer vision, deep learning, human-computer interaction, and AI and cognitive science.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Tom Zongyi Yang, computer vision, multimodal learning, machine learning, UC San Diego
+keywords: Tom Zongyi Yang, computer vision, deep learning, human-computer interaction, cognitive science, UC San Diego
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🎓 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
